@@ -136,6 +136,4 @@ Financial-Risk-Analytics/
 **Arvind Kumar**
 GitHub: [arvkumar-29](https://github.com/arvkumar-29)
 
-**Anshika Mishra**
-GitHub: [Anshika404err](https://github.com/Anshika404err)
-LinkedIn: _add your LinkedIn link here_
+
