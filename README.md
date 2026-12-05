@@ -1,5 +1,5 @@
 # Financial-Risk-Analytics
-# Financial Risk Analytics
+
 
 An end-to-end loan risk analytics project: raw quarterly loan files are cleaned and transformed in **Power Query**, modelled with **DAX**, and presented in a three-page **Power BI** dashboard covering portfolio health, credit risk and loan-level detail.
 
