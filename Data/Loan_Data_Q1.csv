@@ -1,0 +1,401 @@
+Loan_ID,Customer_Name,Loan_Type,Region,Loan_Amount,Interest_Rate,Credit_Score,Tenure_Months,Issue_Date,Status
+LN1001,ADITYA SINGH,Personal,North,396000,9.46,731,48,14-01-2024,Closed
+LN1002,sanjay reddy,BUSINESS,south,2778000,,671,24,16-03-2024,NPA
+LN1003,neha mehta,Personal,South,423000,9.91,607,12,06-01-2024,Closed
+LN1004,Ananya Patel,Personal,South,244000,16.41%,724,48,13-01-2024,Active
+LN1005,VIKRAM REDDY,  Education ,  West ,669000,15.45%,675,36,08-01-2024,Active
+LN1006,Karan Khan,Education,NORTH,1077000,12.93%,738,36,15-03-2024,Active
+LN1007,simran patel,Personal,  East ,333000,,569,36,02-02-2024,Closed
+LN1008,DIVYA SINGH,auto,South,1339000,17.69%,740,12,23-01-2024,Active
+LN1009,Meera Verma,PERSONAL,  South ,172000,16.15,826,36,09-02-2024,Closed
+LN1010,Karan Khan,BUSINESS,South,2147000,17.61,580,120,10-03-2024,Defaulted
+LN1011,  Sneha Patel ,EDUCATION,South,320000,7.78,667,240,21-03-2024,Active
+LN1012,  Ishaan Sharma ,business,NORTH,4031000,9.09,722,48,13-01-2024,Active
+LN1013,Simran Sharma,BUSINESS,  South ,4130000,16.62%,700,240,10-01-2024,Closed
+LN1014,SIMRAN KHAN,PERSONAL,EAST,249000,8.81%,751,12,01-01-2024,Active
+LN1015,  Aditya Singh ,Auto,South,622000,12.53,771,12,08-03-2024,Active
+LN1016,neha khan,Education,  North ,734000,13.22%,701,24,10-02-2024,NPA
+LN1017,Divya Joshi,Home,East,3501000,10.84,612,36,09-01-2024,Closed
+LN1018,karan khan,Education,  North ,1438000,8.71,658,60,06-02-2024,Defaulted
+LN1019,Rohan Joshi,auto,  South ,1429000,9.88%,676,36,26-02-2024,Defaulted
+LN1020,SANJAY MEHTA,AUTO,SOUTH,1032000,16.89%,532,180,06-01-2024,Defaulted
+LN1021,MEERA SINGH,  Auto ,east,846000,14.37%,678,48,01-02-2024,Closed
+LN1022,Rahul Sharma,business,South,2786000,10.61,569,60,09-01-2024,Defaulted
+LN1023,Sanjay Sharma,Education,south,1247000,10.45%,526,180,18-03-2024,Defaulted
+LN1024,Pooja Patel,AUTO,  South ,555000,13.85%,718,180,25-03-2024,Closed
+LN1025,DEEPAK KHAN,Education,WEST,787000,16.17,576,24,08-02-2024,Closed
+LN1026,Meera Mehta,  Education ,West,1577000,10.69%,621,48,31-01-2024,Active
+LN1027,Simran Singh,  Business ,  South ,3982000,7.06,664,120,14-01-2024,Closed
+LN1028,meera khan,EDUCATION,East,1073000,15.97,791,240,05-03-2024,Active
+LN1029,  Aditya Iyer ,personal,  West ,91000,10.69,645,12,10-03-2024,NPA
+LN1030,  Amit Patel ,  Business ,  South ,660000,11.28%,,48,15-03-2024,Active
+LN1031,Vikram Mehta,Business,WEST,4328000,11.45,590,240,22-01-2024,NPA
+LN1032,Sanjay Patel,  Auto ,North,1231000,11.17%,776,12,28-01-2024,Active
+LN1033,ISHAAN MEHTA,  Personal ,east,152000,15.3%,685,36,01-02-2024,Closed
+LN1034,POOJA IYER,Personal,South,209000,,531,60,21-01-2024,Active
+LN1035,Sanjay Khan,  Personal ,  East ,269000,7.45,,36,09-03-2024,Closed
+LN1036,sneha verma,  Auto ,  South ,1290000,13.78,548,180,09-03-2024,Active
+LN1037,ANANYA VERMA,  Auto ,West,872000,15.78%,,48,13-02-2024,Active
+LN1038,Amit Khan,Business,  East ,1262000,11.93%,716,120,03-01-2024,Active
+LN1039,Kavya Mehta,Auto,East,1397000,9.12%,659,48,16-01-2024,Active
+LN1040,Rohan Khan,Auto,  East ,559000,7.16,705,240,09-03-2024,Active
+LN1041,Vikram Patel,PERSONAL,North,255000,8.25,657,180,09-01-2024,Closed
+LN1042,Vikram Mehta,Home,NORTH,5190000,15.53,839,48,18-02-2024,Active
+LN1043,DEEPAK VERMA,home,  South ,7147000,7.03%,676,24,27-02-2024,Active
+LN1044,Neha Khan,  Auto ,  East ,422000,16.09,691,60,10-01-2024,Active
+LN1045,vikram sharma,Personal,NORTH,,15.08,505,240,18-03-2024,Active
+LN1046,Rahul Reddy,AUTO,  East ,1192000,9.0%,550,240,15-03-2024,Closed
+LN1047,  Simran Khan ,Education,South,1782000,9.78,697,120,15-01-2024,Active
+LN1048,Ishaan Sharma,BUSINESS,south,2687000,15.36%,668,12,27-01-2024,Active
+LN1049,  Meera Singh ,Personal,  South ,416000,16.15%,616,48,04-03-2024,Active
+LN1050,aarav patel,Home,WEST,7829000,16.5,670,240,05-02-2024,Active
+LN1051,  Rahul Khan ,  Education ,  South ,1628000,17.26,667,12,25-01-2024,Closed
+LN1052,  Rohan Verma ,auto,East,504000,16.57,572,180,26-02-2024,Closed
+LN1053,Neha Singh,  Education ,North,1986000,14.91%,602,240,03-03-2024,NPA
+LN1054,Karan Iyer,AUTO,SOUTH,964000,16.94%,713,24,06-01-2024,Active
+LN1055,NEHA JOSHI,Home,west,3580000,9.55,540,60,22-03-2024,Active
+LN1056,amit mehta,auto,  North ,707000,12.03%,661,60,08-02-2024,Defaulted
+LN1057,DIVYA PATEL,Personal,north,447000,16.16%,785,240,06-02-2024,Defaulted
+LN1058,Amit Joshi,auto,south,904000,15.06%,580,240,12-01-2024,Active
+LN1059,Aarav Patel,Auto,west,1113000,7.83%,693,60,29-01-2024,Closed
+LN1060,  Sneha Verma ,auto,West,,8.19,564,36,30-01-2024,Defaulted
+LN1061,Simran Iyer,PERSONAL,West,119000,8.07,624,240,09-03-2024,Closed
+LN1062,amit joshi,Auto,west,744000,7.36,758,48,17-02-2024,Closed
+LN1063,ADITYA JOSHI,Business,SOUTH,914000,14.03%,712,120,03-01-2024,Closed
+LN1064,rohan sharma,EDUCATION,East,466000,7.03%,693,36,19-01-2024,Active
+LN1065,  Karan Patel ,Business,  North ,4704000,12.24%,513,180,16-02-2024,Active
+LN1066,  Simran Reddy ,Business,  East ,3138000,7.81%,635,180,11-01-2024,NPA
+LN1067,sanjay verma,  Personal ,east,270000,15.46%,738,120,28-01-2024,Closed
+LN1068,Vivaan Mehta,Business,East,1263000,7.74%,555,180,11-01-2024,Closed
+LN1069,sneha verma,Business,East,3059000,17.65%,757,60,17-03-2024,Closed
+LN1070,KAVYA SHARMA,education,east,1456000,17.72,553,120,20-03-2024,Defaulted
+LN1071,priya reddy,home,North,1751000,8.56%,576,36,22-03-2024,NPA
+LN1072,Ananya Joshi,education,West,757000,7.55,623,60,11-01-2024,Active
+LN1073,kavya patel,Education,  North ,,11.35%,646,180,17-03-2024,Active
+LN1074,Aditya Reddy,  Home ,  West ,4401000,12.5%,,60,26-03-2024,NPA
+LN1075,  Sanjay Mehta ,Personal,  North ,475000,17.42%,714,60,28-02-2024,Active
+LN1076,Rohan Singh,HOME,EAST,2434000,7.84,648,36,22-03-2024,Closed
+LN1077,divya reddy,PERSONAL,West,439000,12.44,728,240,13-03-2024,Active
+LN1078,Neha Verma,Auto,  West ,1339000,13.51%,799,12,15-02-2024,Closed
+LN1079,Karan Gupta,HOME,  West ,5190000,8.66%,615,36,08-01-2024,Closed
+LN1080,pooja patel,Business,south,928000,11.5%,752,24,13-02-2024,Active
+LN1081,  Karan Verma ,Auto,East,473000,14.28,611,120,17-01-2024,Closed
+LN1082,Ishaan Joshi,Auto,north,693000,17.42%,782,36,03-03-2024,Active
+LN1083,deepak mehta,  Home ,South,7407000,15.9,735,48,22-01-2024,Closed
+LN1084,Pooja Joshi,  Business ,SOUTH,3513000,16.94%,525,36,25-01-2024,Active
+LN1085,Rohan Iyer,BUSINESS,west,1521000,8.13%,740,12,07-03-2024,Active
+LN1086,RAHUL GUPTA,Auto,  East ,1067000,9.59%,578,36,11-01-2024,Active
+LN1087,Sneha Patel,Education,  South ,1323000,9.82%,696,240,20-01-2024,NPA
+LN1088,Amit Singh,  Business ,South,4721000,13.56%,,120,03-01-2024,Defaulted
+LN1089,Aarav Reddy,education,South,999000,12.58%,507,120,03-01-2024,Defaulted
+LN1090,Priya Gupta,  Auto ,north,658000,13.01,616,48,23-03-2024,Defaulted
+LN1091,vivaan reddy,Home,  East ,5948000,10.41,719,180,20-02-2024,Closed
+LN1092,Aditya Iyer,  Business ,South,4564000,10.73,608,60,24-01-2024,Active
+LN1093,Sanjay Patel,Auto,west,1209000,11.69,617,36,29-03-2024,Active
+LN1094,Vikram Sharma,EDUCATION,west,271000,14.46,774,120,26-02-2024,Active
+LN1095,ishaan patel,  Home ,South,,14.15,570,60,01-02-2024,Closed
+LN1096,Rahul Reddy,Home,east,5203000,8.35,643,36,10-01-2024,Closed
+LN1097,Amit Khan,HOME,North,7988000,8.33%,689,60,26-01-2024,Closed
+LN1098,KARAN REDDY,Business,SOUTH,1104000,12.78%,556,180,22-02-2024,Closed
+LN1099,Kavya Singh,personal,south,165000,8.78,583,24,31-03-2024,Active
+LN1100,Aarav Verma,Education,EAST,1478000,8.7,651,180,25-03-2024,Active
+LN1101,MEERA KHAN,education,south,1031000,12.31%,604,120,28-03-2024,Closed
+LN1102,Sneha Gupta,Business,  East ,4718000,8.44%,878,180,17-02-2024,Closed
+LN1103,Meera Sharma,  Home ,WEST,7751000,14.93%,741,48,25-01-2024,Active
+LN1104,rohan patel,  Auto ,East,1263000,,466,180,24-03-2024,Defaulted
+LN1105,Ishaan Gupta,  Education ,east,1122000,7.81,698,120,05-03-2024,Active
+LN1106,Rohan Mehta,EDUCATION,East,292000,11.42,767,120,06-01-2024,Closed
+LN1107,sanjay mehta,Auto,west,1452000,12.61%,570,48,03-03-2024,Active
+LN1108,Ishaan Singh,  Home ,  East ,7845000,12.77,600,36,20-03-2024,Active
+LN1109,karan iyer,EDUCATION,West,1645000,16.6%,691,120,08-01-2024,Closed
+LN1110,  Neha Singh ,auto,west,804000,13.71,459,60,25-01-2024,NPA
+LN1111,amit khan,  Education ,SOUTH,1783000,17.78%,620,60,14-02-2024,Closed
+LN1112,  Vivaan Verma ,home,West,3460000,8.2,581,36,16-03-2024,Defaulted
+LN1113,Vivaan Verma,EDUCATION,NORTH,1177000,14.18%,712,180,01-03-2024,Active
+LN1114,vivaan sharma,Personal,north,453000,17.97,652,60,20-02-2024,Active
+LN1115,Kavya Gupta,education,East,758000,16.36%,447,48,29-02-2024,Defaulted
+LN1116,Rahul Singh,business,WEST,3186000,16.1%,668,240,06-03-2024,Closed
+LN1117,Karan Patel,auto,East,783000,9.88%,558,48,16-02-2024,NPA
+LN1118,SIMRAN SINGH,Home,North,7625000,12.26,601,240,28-02-2024,Active
+LN1119,  Ananya Mehta ,Education,West,1372000,16.93,788,240,26-01-2024,Active
+LN1120,Ananya Mehta,Education,west,1577000,7.64%,769,24,29-02-2024,Active
+LN1121,  Amit Iyer ,  Personal ,West,443000,10.16,761,36,24-01-2024,Active
+LN1122,Neha Khan,  Home ,WEST,5832000,17.92,651,48,20-02-2024,Active
+LN1123,Aditya Verma,Home,West,4934000,8.24,793,12,25-03-2024,Active
+LN1124,Vikram Reddy,Business,EAST,962000,9.58%,604,60,28-01-2024,Closed
+LN1125,Amit Iyer,education,  West ,1705000,7.67%,673,36,16-03-2024,Active
+LN1126,Sanjay Iyer,Education,  South ,815000,12.21%,734,48,29-01-2024,Active
+LN1127,Ananya Mehta,PERSONAL,WEST,76000,8.02,814,120,25-01-2024,Closed
+LN1128,ANANYA IYER,Home,east,7618000,17.31%,578,180,16-01-2024,Active
+LN1129,VIVAAN MEHTA,AUTO,north,1261000,12.47%,652,180,13-01-2024,Active
+LN1130,  Meera Khan ,HOME,EAST,5590000,11.18%,767,36,01-02-2024,Active
+LN1131,SNEHA VERMA,Education,South,1875000,12.76%,885,240,10-01-2024,Active
+LN1132,kavya joshi,Education,WEST,,17.04%,,24,25-03-2024,Active
+LN1133,Sneha Patel,Home,  North ,4751000,15.97%,699,180,04-02-2024,Active
+LN1134,Ishaan Joshi,PERSONAL,South,305000,14.73%,762,240,11-01-2024,Closed
+LN1135,pooja verma,AUTO,South,332000,7.36,753,180,10-02-2024,Active
+LN1136,Aditya Reddy,Business,west,1142000,15.31%,591,12,18-01-2024,Closed
+LN1137,Sneha Verma,business,  South ,2021000,17.35%,575,36,25-02-2024,Active
+LN1138,Deepak Joshi,Personal,West,277000,8.01%,664,12,09-02-2024,Defaulted
+LN1139,Sneha Mehta,EDUCATION,WEST,225000,10.57%,761,36,19-02-2024,Active
+LN1140,Sneha Khan,Home,  South ,3760000,7.7%,727,24,25-02-2024,Active
+LN1141,rohan patel,Business,  South ,4106000,15.84,598,120,12-02-2024,NPA
+LN1142,Pooja Reddy,Business,South,4522000,17.66%,768,36,07-02-2024,Active
+LN1143,neha singh,BUSINESS,  West ,1066000,15.77%,717,24,29-03-2024,Active
+LN1144,Simran Mehta,Education,south,1981000,11.41,638,36,05-03-2024,Active
+LN1145,  Vikram Singh ,business,  West ,586000,15.76,739,36,14-01-2024,Active
+LN1146,  Ananya Joshi ,personal,West,109000,10.25%,643,240,11-01-2024,Active
+LN1147,Karan Gupta,PERSONAL,East,381000,8.27,609,180,13-02-2024,Active
+LN1148,Sanjay Iyer,BUSINESS,south,4040000,13.93,815,24,24-01-2024,Closed
+LN1149,Divya Iyer,Education,east,1573000,12.03,690,240,03-02-2024,Closed
+LN1150,Amit Gupta,  Auto ,West,473000,17.11%,733,36,16-03-2024,Active
+LN1151,Vivaan Reddy,  Business ,SOUTH,1866000,14.1%,568,180,23-01-2024,Active
+LN1152,Sneha Patel,business,South,3904000,11.5%,555,60,03-03-2024,NPA
+LN1153,  Simran Sharma ,Business,  South ,1427000,12.45,518,24,06-03-2024,Closed
+LN1154,ISHAAN SINGH,Home,East,5184000,10.27%,597,180,05-01-2024,NPA
+LN1155,Neha Patel,home,NORTH,4373000,15.86%,695,180,13-03-2024,Closed
+LN1156,POOJA KHAN,Home,  East ,3545000,14.72%,498,180,17-01-2024,Active
+LN1157,aditya khan,Personal,WEST,282000,14.64%,537,180,17-02-2024,Active
+LN1158,Vivaan Sharma,  Auto ,North,1420000,16.11%,745,36,13-02-2024,Active
+LN1159,kavya verma,BUSINESS,  North ,2972000,8.45%,700,60,24-03-2024,Closed
+LN1160,Deepak Sharma,business,  North ,,14.21%,791,36,31-03-2024,Active
+LN1161,Rohan Verma,Personal,North,120000,10.45,654,36,08-02-2024,Closed
+LN1162,  Ishaan Mehta ,home,west,7124000,17.12,618,36,19-03-2024,Active
+LN1163,  Karan Singh ,home,NORTH,1719000,13.68%,544,240,29-03-2024,Active
+LN1164,AMIT JOSHI,  Education ,North,939000,7.78,619,24,02-01-2024,Defaulted
+LN1165,Aditya Joshi,Home,south,3846000,15.68%,690,24,05-03-2024,Active
+LN1166,  Aditya Patel ,HOME,NORTH,5894000,17.72,667,24,20-01-2024,Active
+LN1167,Amit Joshi,education,south,,15.16%,599,36,23-01-2024,Closed
+LN1168,  Vikram Verma ,  Personal ,East,221000,15.49%,611,240,04-01-2024,Active
+LN1169,Aarav Singh,  Home ,  East ,3371000,,658,36,15-01-2024,Closed
+LN1170,aditya mehta,Personal,NORTH,264000,13.08,701,48,24-03-2024,Closed
+LN1171,NEHA MEHTA,  Business ,East,3181000,10.11%,751,240,09-02-2024,Closed
+LN1172,Aarav Reddy,  Education ,East,,15.37%,702,48,01-02-2024,Active
+LN1173,Amit Khan,Business,North,1262000,8.57,894,36,05-02-2024,Active
+LN1174,pooja reddy,  Education ,EAST,1556000,13.25%,601,24,25-02-2024,Active
+LN1175,Deepak Patel,Education,south,1032000,11.95,692,12,10-02-2024,Closed
+LN1176,  Priya Sharma ,  Home ,South,4414000,8.0%,686,240,01-02-2024,Closed
+LN1177,vikram mehta,Personal,North,151000,17.81,829,48,17-01-2024,Active
+LN1178,Pooja Khan,  Home ,WEST,2503000,8.01%,672,120,12-02-2024,Active
+LN1179,  Aditya Patel ,AUTO,WEST,803000,13.76,611,48,19-03-2024,Closed
+LN1180,POOJA PATEL,Personal,East,295000,17.88,676,48,15-02-2024,Defaulted
+LN1181,Vivaan Singh,  Auto ,EAST,776000,12.82,900,36,15-03-2024,Active
+LN1182,meera joshi,AUTO,West,1020000,17.05,760,24,04-01-2024,Active
+LN1183,Rahul Sharma,PERSONAL,South,462000,17.1,656,120,26-01-2024,Active
+LN1184,MEERA REDDY,Business,EAST,2972000,13.45,659,36,13-02-2024,Closed
+LN1185,RAHUL MEHTA,Auto,  North ,1101000,17.44,761,36,14-03-2024,Active
+LN1186,AARAV PATEL,AUTO,north,481000,17.81,764,60,22-01-2024,Closed
+LN1187,VIKRAM SINGH,  Personal ,North,302000,17.66%,549,60,22-02-2024,Defaulted
+LN1188,Aditya Reddy,Auto,West,1000000,17.47,756,180,10-01-2024,Active
+LN1189,NEHA PATEL,Business,  North ,3852000,9.26,682,240,25-01-2024,Active
+LN1190,  Neha Verma ,Business,  East ,4434000,,694,240,25-03-2024,Closed
+LN1191,Kavya Mehta,PERSONAL,North,239000,11.08%,604,120,18-02-2024,Active
+LN1192,MEERA MEHTA,  Education ,East,1921000,9.5,590,180,08-01-2024,Closed
+LN1193,ANANYA SINGH,Education,West,501000,13.29%,562,180,20-03-2024,NPA
+LN1194,pooja joshi,home,West,4119000,16.18%,613,180,03-02-2024,NPA
+LN1195,amit iyer,  Home ,West,2365000,15.34%,731,240,13-01-2024,NPA
+LN1196,meera patel,Auto,east,1122000,11.43%,756,60,20-03-2024,Active
+LN1197,ANANYA KHAN,  Personal ,West,446000,10.31%,723,120,26-02-2024,Active
+LN1198,PRIYA SINGH,Home,South,5651000,7.72,648,240,31-03-2024,Defaulted
+LN1199,DIVYA KHAN,  Auto ,east,1112000,16.06%,639,36,05-03-2024,Active
+LN1200,sneha singh,  Personal ,North,75000,10.14,590,240,19-02-2024,Active
+LN1201,amit khan,EDUCATION,west,1659000,13.69%,680,180,09-02-2024,Active
+LN1202,rahul patel,auto,SOUTH,878000,13.18%,599,48,17-03-2024,Closed
+LN1203,Vivaan Mehta,EDUCATION,EAST,1542000,8.54,594,240,04-01-2024,Closed
+LN1204,KAVYA JOSHI,education,NORTH,1921000,10.3%,704,120,22-01-2024,Closed
+LN1205,  Divya Verma ,BUSINESS,  North ,4299000,9.87,679,60,07-02-2024,Closed
+LN1206,Rahul Gupta,  Home ,EAST,4307000,8.51,581,120,26-01-2024,Active
+LN1207,  Sanjay Iyer ,  Auto ,West,1302000,13.34%,699,12,21-01-2024,Closed
+LN1208,sneha reddy,PERSONAL,  North ,,,810,60,08-03-2024,Closed
+LN1209,MEERA REDDY,AUTO,West,991000,12.72%,754,48,08-03-2024,Closed
+LN1210,Kavya Joshi,Home,North,5633000,15.07,628,12,16-03-2024,Defaulted
+LN1211,ishaan joshi,Personal,  South ,409000,13.02,583,24,01-03-2024,Active
+LN1212,  Ananya Reddy ,auto,South,1319000,8.25%,703,240,14-01-2024,Closed
+LN1213,ISHAAN PATEL,  Business ,east,4547000,14.39,656,240,15-01-2024,Defaulted
+LN1214,VIVAAN SHARMA,HOME,east,4450000,16.62,665,240,07-02-2024,Active
+LN1215,PRIYA VERMA,Personal,South,283000,8.25,602,180,21-02-2024,Active
+LN1216,  Rohan Khan ,Education,  West ,1451000,14.46%,719,12,24-01-2024,Closed
+LN1217,Karan Mehta,  Personal ,  South ,420000,15.44,621,120,14-03-2024,Active
+LN1218,Meera Gupta,  Home ,EAST,6520000,16.23%,530,120,12-03-2024,Active
+LN1219,  Rahul Verma ,Home,  North ,5260000,15.99%,576,180,11-01-2024,Defaulted
+LN1220,ananya khan,education,NORTH,1821000,7.0%,632,240,12-01-2024,Closed
+LN1221,Neha Joshi,education,North,399000,14.88%,530,36,15-01-2024,Closed
+LN1222,Ananya Reddy,  Business ,North,2104000,8.18%,682,24,19-03-2024,Active
+LN1223,Karan Gupta,EDUCATION,South,1707000,12.49,706,180,08-03-2024,Active
+LN1224,  Rahul Patel ,AUTO,  South ,1157000,12.55,646,60,19-02-2024,Active
+LN1225,Priya Joshi,auto,north,729000,13.96%,610,240,26-01-2024,Closed
+LN1226,Pooja Gupta,Business,south,2842000,14.42%,455,36,09-03-2024,Closed
+LN1227,Simran Singh,  Home ,South,1764000,10.25,733,60,10-03-2024,Active
+LN1228,deepak singh,Business,SOUTH,3061000,11.26,543,60,28-03-2024,Closed
+LN1229,kavya sharma,  Personal ,South,70000,12.65%,681,36,18-02-2024,Active
+LN1230,KARAN SINGH,Education,North,1204000,16.27%,711,36,08-02-2024,Active
+LN1231,Simran Sharma,personal,WEST,234000,14.3,550,48,12-02-2024,Closed
+LN1232,Amit Joshi,  Auto ,West,1090000,11.2%,811,60,15-01-2024,Active
+LN1233,SANJAY VERMA,Education,West,,17.69,695,36,09-03-2024,Defaulted
+LN1234,  Kavya Iyer ,  Auto ,  West ,411000,7.42%,679,120,10-01-2024,Defaulted
+LN1235,Neha Mehta,personal,  West ,73000,13.8,534,180,15-03-2024,Active
+LN1236,rohan patel,Home,South,7617000,12.87,632,12,18-01-2024,Defaulted
+LN1237,KARAN GUPTA,EDUCATION,South,1732000,7.94%,570,60,27-01-2024,NPA
+LN1238,simran verma,Home,East,1945000,14.38,729,48,13-03-2024,Active
+LN1239,NEHA MEHTA,Auto,east,442000,9.58%,576,180,06-02-2024,NPA
+LN1240,  Meera Khan ,auto,  East ,1193000,9.71,764,24,29-01-2024,Active
+LN1241,  Vikram Mehta ,Auto,South,456000,12.92,691,60,03-02-2024,Closed
+LN1242,Rohan Khan,Business,  North ,3496000,14.19,621,120,20-01-2024,Closed
+LN1243,Meera Reddy,EDUCATION,WEST,566000,8.54,599,24,21-01-2024,Active
+LN1244,Rahul Verma,home,East,4679000,12.7%,521,36,16-02-2024,Active
+LN1245,Meera Mehta,Education,  South ,656000,12.68,562,36,18-02-2024,Active
+LN1246,  Rahul Verma ,  Auto ,WEST,622000,9.33%,519,36,24-01-2024,Active
+LN1247,  Priya Joshi ,Home,north,5699000,8.77%,773,24,21-03-2024,Active
+LN1248,Priya Mehta,business,south,2297000,16.54,691,240,22-01-2024,Active
+LN1249,Divya Sharma,Business,North,3938000,9.23%,627,240,05-03-2024,Closed
+LN1250,  Sanjay Singh ,  Education ,East,1529000,16.1,688,24,27-03-2024,Active
+LN1251,Aarav Mehta,Home,  North ,4847000,,691,48,10-03-2024,Active
+LN1252,KAVYA IYER,  Auto ,WEST,1498000,8.17%,639,120,24-02-2024,Active
+LN1253,  Ananya Joshi ,auto,NORTH,543000,11.38,522,180,18-01-2024,Active
+LN1254,  Vivaan Iyer ,Personal,East,357000,16.06%,587,12,01-03-2024,Closed
+LN1255,Divya Gupta,business,South,2842000,14.23,603,36,07-03-2024,Defaulted
+LN1256,aditya joshi,Auto,east,1109000,15.58%,682,60,15-02-2024,Closed
+LN1257,Karan Patel,Business,  East ,4647000,9.87%,766,180,22-02-2024,Closed
+LN1258,POOJA SINGH,auto,west,1243000,17.57%,609,12,28-02-2024,Active
+LN1259,KAVYA GUPTA,  Auto ,SOUTH,1435000,16.03%,772,48,10-01-2024,Active
+LN1260,Meera Mehta,Home,  North ,4416000,16.18,734,120,20-03-2024,Active
+LN1261,Sanjay Khan,Education,  East ,773000,17.83%,730,36,06-03-2024,Active
+LN1262,DIVYA PATEL,Education,EAST,,12.06,583,60,29-03-2024,Active
+LN1263,Vikram Singh,auto,South,1047000,11.61%,698,180,17-02-2024,Active
+LN1264,  Simran Reddy ,home,East,2946000,12.2,746,12,02-01-2024,Closed
+LN1265,Kavya Reddy,  Personal ,north,280000,16.23%,674,48,13-01-2024,Active
+LN1266,Aditya Iyer,education,WEST,927000,8.92,727,36,06-02-2024,Closed
+LN1267,  Kavya Mehta ,business,west,1148000,16.34%,580,240,10-01-2024,Active
+LN1268,Pooja Verma,Personal,West,388000,8.38,573,12,31-01-2024,Defaulted
+LN1269,NEHA KHAN,BUSINESS,South,1772000,8.14%,364,12,20-03-2024,Closed
+LN1270,Simran Gupta,Auto,West,1407000,16.51%,615,180,29-02-2024,Active
+LN1271,karan gupta,auto,West,1204000,9.5%,,12,12-01-2024,Active
+LN1272,  Simran Iyer ,BUSINESS,  South ,2899000,10.3,604,180,25-02-2024,Active
+LN1273,ANANYA VERMA,HOME,East,7108000,13.75,499,240,29-03-2024,Active
+LN1274,NEHA PATEL,  Education ,NORTH,239000,12.41%,643,24,11-02-2024,Active
+LN1275,rohan sharma,  Auto ,North,1249000,12.48%,521,240,17-02-2024,NPA
+LN1276,SNEHA SHARMA,  Auto ,North,549000,15.99%,735,48,02-01-2024,Closed
+LN1277,Vivaan Singh,AUTO,west,1366000,15.01%,708,12,11-03-2024,Active
+LN1278,Rohan Reddy,PERSONAL,  South ,54000,11.35,639,24,01-02-2024,Active
+LN1279,AMIT KHAN,Personal,west,114000,14.71,780,36,14-01-2024,Active
+LN1280,Kavya Mehta,BUSINESS,North,4514000,13.15%,707,36,10-03-2024,Closed
+LN1281,divya singh,Education,WEST,1702000,,657,240,18-02-2024,Active
+LN1282,Rohan Gupta,AUTO,  North ,959000,10.55%,662,48,23-03-2024,NPA
+LN1283,  Aarav Singh ,Education,West,1636000,12.39%,603,120,20-03-2024,Closed
+LN1284,NEHA VERMA,Business,North,977000,16.04%,590,48,31-03-2024,Active
+LN1285,Deepak Iyer,EDUCATION,South,1734000,17.42,595,180,12-03-2024,Closed
+LN1286,sanjay iyer,Education,South,921000,17.98,562,48,26-02-2024,Active
+LN1287,neha sharma,AUTO,south,370000,17.56,597,12,01-01-2024,Closed
+LN1288,rohan gupta,auto,SOUTH,1439000,17.11%,736,60,06-03-2024,Active
+LN1289,ishaan mehta,Business,West,4452000,7.85,602,12,11-02-2024,Active
+LN1290,pooja sharma,Business,north,2357000,11.58,633,36,16-01-2024,Closed
+LN1291,POOJA GUPTA,home,  North ,7667000,11.32%,798,12,27-02-2024,Active
+LN1292,Vikram Singh,Business,SOUTH,1568000,12.52%,705,24,30-03-2024,Active
+LN1293,  Amit Mehta ,Education,  South ,590000,11.66%,773,12,14-02-2024,Active
+LN1294,neha sharma,Auto,  East ,530000,8.72,731,240,11-01-2024,Defaulted
+LN1295,Aarav Iyer,Home,north,5995000,13.01%,656,36,03-02-2024,Defaulted
+LN1296,Kavya Reddy,Home,  East ,3722000,15.68%,598,48,20-03-2024,Active
+LN1297,Vivaan Singh,personal,  East ,145000,13.57,745,180,12-01-2024,Active
+LN1298,Kavya Iyer,Auto,EAST,783000,10.91%,601,36,08-02-2024,Active
+LN1299,neha mehta,  Home ,SOUTH,6624000,17.57,735,36,19-03-2024,Closed
+LN1300,ROHAN MEHTA,home,North,7140000,16.49%,706,24,09-02-2024,Closed
+LN1301,KAVYA GUPTA,Home,SOUTH,4868000,16.68,638,12,22-02-2024,Active
+LN1302,Meera Gupta,Auto,west,772000,13.66%,508,36,19-03-2024,Active
+LN1303,ANANYA VERMA,  Home ,west,3710000,11.49,693,240,02-01-2024,Active
+LN1304,Karan Sharma,Personal,  West ,418000,13.69,715,12,18-02-2024,Active
+LN1305,  Neha Patel ,EDUCATION,west,1767000,13.13%,543,12,07-03-2024,Closed
+LN1306,  Simran Gupta ,  Business ,  East ,1240000,16.13,749,12,27-02-2024,Active
+LN1307,Deepak Reddy,Home,West,7328000,10.56%,688,36,24-03-2024,Active
+LN1308,vivaan iyer,home,west,6902000,17.03%,633,36,13-03-2024,NPA
+LN1309,MEERA SINGH,Home,  West ,5257000,15.42,667,180,02-01-2024,Active
+LN1310,rohan sharma,Personal,South,192000,9.69,658,60,11-03-2024,Active
+LN1311,deepak mehta,Personal,north,388000,14.39,611,120,19-03-2024,Active
+LN1312,Karan Iyer,PERSONAL,South,83000,15.34,688,12,11-03-2024,NPA
+LN1313,DIVYA REDDY,Education,West,788000,14.58%,763,240,31-03-2024,Active
+LN1314,Ishaan Singh,  Education ,West,,,651,120,07-02-2024,Closed
+LN1315,  Rahul Reddy ,Home,NORTH,4021000,10.1,720,48,09-01-2024,Active
+LN1316,  Rahul Khan ,Business,East,1612000,17.08,664,120,05-01-2024,Active
+LN1317,Simran Gupta,Education,WEST,335000,16.77%,596,24,15-02-2024,Closed
+LN1318,Neha Singh,auto,South,1147000,14.81%,511,120,04-02-2024,Closed
+LN1319,Rahul Gupta,Personal,SOUTH,128000,12.31,641,12,05-03-2024,Closed
+LN1320,Vivaan Verma,education,North,290000,8.27%,666,60,09-02-2024,Active
+LN1321,Divya Joshi,Home,South,6997000,10.51%,,120,26-02-2024,Active
+LN1322,Aarav Khan,Auto,West,445000,13.31,727,24,22-01-2024,Active
+LN1323,  Simran Verma ,Education,South,1462000,14.59%,758,240,27-02-2024,Active
+LN1324,  Rahul Reddy ,  Business ,North,1677000,12.18,579,240,29-01-2024,Defaulted
+LN1325,simran verma,Business,  West ,1543000,15.45,606,180,18-03-2024,Active
+LN1326,sanjay mehta,Home,SOUTH,2041000,17.71,673,24,19-02-2024,Closed
+LN1327,divya iyer,  Business ,North,4147000,10.58%,751,48,13-01-2024,Closed
+LN1328,ananya reddy,Personal,  East ,126000,15.33,739,120,25-03-2024,Active
+LN1329,amit verma,Education,  South ,327000,8.4%,751,180,07-02-2024,Closed
+LN1330,AMIT IYER,business,SOUTH,2230000,11.2%,652,12,10-03-2024,Defaulted
+LN1331,Divya Iyer,PERSONAL,West,93000,14.24,775,180,18-01-2024,Active
+LN1332,Sanjay Joshi,auto,North,315000,9.48%,807,240,24-02-2024,Active
+LN1333,Meera Verma,Business,East,2789000,15.03,695,12,08-03-2024,Active
+LN1334,NEHA PATEL,Personal,East,290000,12.16%,651,60,06-03-2024,Defaulted
+LN1335,KAVYA PATEL,Business,east,723000,14.22,556,60,07-02-2024,Defaulted
+LN1336,SNEHA KHAN,Personal,north,428000,13.64,604,24,16-03-2024,Active
+LN1337,amit sharma,Home,NORTH,3449000,11.54%,738,240,19-02-2024,Active
+LN1338,  Neha Khan ,education,North,1645000,9.57,531,120,28-03-2024,Active
+LN1339,Vikram Singh,auto,south,1496000,8.08,623,12,24-03-2024,Closed
+LN1340,Vivaan Sharma,Personal,North,103000,11.52,721,48,08-03-2024,Active
+LN1341,Neha Khan,  Personal ,  East ,339000,11.14%,764,120,23-03-2024,Closed
+LN1342,  Deepak Verma ,AUTO,WEST,1095000,15.55,723,240,18-02-2024,Active
+LN1343,AARAV KHAN,Business,  North ,1346000,17.04,685,60,03-02-2024,Active
+LN1344,ADITYA JOSHI,Business,  West ,4519000,13.32,786,24,06-03-2024,Closed
+LN1345,NEHA SINGH,Auto,  North ,485000,7.61%,621,48,23-03-2024,Active
+LN1346,Ananya Sharma,PERSONAL,  West ,299000,13.94,726,24,15-02-2024,Active
+LN1347,  Ananya Joshi ,Business,South,803000,11.94,493,48,03-01-2024,Active
+LN1348,Aarav Gupta,home,  North ,5360000,12.38%,623,36,03-01-2024,Active
+LN1349,Pooja Reddy,Personal,south,461000,13.77,751,48,09-01-2024,Active
+LN1350,Sneha Mehta,AUTO,North,589000,7.7%,739,180,05-02-2024,Active
+LN1351,ananya gupta,Business,  West ,2824000,17.19,669,48,31-03-2024,Active
+LN1352,AARAV JOSHI,PERSONAL,North,363000,13.56,665,24,04-03-2024,Closed
+LN1353,MEERA KHAN,EDUCATION,North,766000,13.89%,559,120,27-01-2024,Active
+LN1354,Aarav Khan,Auto,NORTH,388000,13.79,655,240,28-02-2024,Active
+LN1355,  Sneha Verma ,Home,West,4171000,9.53%,656,180,15-01-2024,Closed
+LN1356,Rahul Gupta,Business,north,1617000,8.96%,467,36,17-02-2024,Defaulted
+LN1357,Simran Singh,  Business ,WEST,1784000,10.78,606,240,07-02-2024,Active
+LN1358,Rohan Mehta,  Business ,North,2530000,15.1,674,240,01-02-2024,Active
+LN1359,SANJAY SINGH,business,EAST,4206000,15.78,559,24,13-01-2024,Defaulted
+LN1360,ROHAN IYER,auto,West,1468000,,640,24,28-02-2024,Closed
+LN1361,Rahul Sharma,education,North,1310000,9.97,752,180,19-03-2024,Active
+LN1362,Rahul Singh,Auto,West,1444000,11.03,679,48,23-03-2024,Closed
+LN1363,Ishaan Khan,Auto,  East ,411000,14.48%,617,120,05-02-2024,Closed
+LN1364,ishaan gupta,Personal,  South ,94000,9.07%,716,36,28-02-2024,Active
+LN1365,ADITYA SHARMA,Personal,  East ,292000,12.96,596,120,17-01-2024,Closed
+LN1366,neha gupta,BUSINESS,west,4843000,13.53%,889,60,30-03-2024,Active
+LN1367,ROHAN GUPTA,Auto,north,1396000,13.8,611,36,21-01-2024,Active
+LN1368,priya joshi,Home,  North ,6952000,13.19%,879,240,05-01-2024,Closed
+LN1369,Vikram Gupta,  Auto ,East,978000,13.01,792,240,05-03-2024,Active
+LN1370,Divya Singh,Education,south,1022000,8.29%,858,48,04-01-2024,Active
+LN1371,AMIT IYER,  Business ,  East ,2092000,17.73,559,120,20-02-2024,Defaulted
+LN1372,DEEPAK PATEL,  Auto ,WEST,1448000,10.86%,457,24,27-02-2024,Defaulted
+LN1373,Simran Khan,AUTO,SOUTH,1069000,17.85,481,180,09-01-2024,NPA
+LN1374,rohan patel,  Business ,north,2989000,7.46%,688,180,08-02-2024,Closed
+LN1375,meera verma,Home,north,6406000,12.42,810,36,09-01-2024,Active
+LN1376,amit sharma,business,North,3427000,16.66%,687,48,18-01-2024,Active
+LN1377,Amit Verma,Personal,EAST,473000,10.55%,615,12,10-02-2024,Defaulted
+LN1378,Sneha Singh,Auto,  North ,1143000,11.1%,628,240,03-03-2024,Active
+LN1379,rahul gupta,Home,NORTH,2638000,10.43,751,36,16-02-2024,Active
+LN1380,  Aarav Khan ,Home,South,2566000,10.38,612,12,27-01-2024,Active
+LN1381,VIKRAM SINGH,personal,North,,7.48%,466,36,08-02-2024,Closed
+LN1382,Ishaan Mehta,Education,SOUTH,1951000,10.83%,697,60,21-01-2024,Closed
+LN1383,ishaan gupta,  Personal ,WEST,485000,9.35,700,48,05-03-2024,Closed
+LN1384,vivaan verma,  Auto ,  North ,1364000,8.36,653,60,15-01-2024,Closed
+LN1385,Amit Gupta,  Business ,  North ,2046000,17.83,673,240,24-02-2024,Closed
+LN1386,ADITYA REDDY,personal,South,405000,8.58,750,180,21-02-2024,Closed
+LN1387,KARAN PATEL,  Business ,North,3778000,13.4,634,60,04-02-2024,Active
+LN1388,DIVYA REDDY,home,North,2058000,,800,240,07-01-2024,Active
+LN1389,  Ishaan Iyer ,business,  West ,,10.78,590,240,10-03-2024,Defaulted
+LN1390,  Ishaan Mehta ,Home,  West ,7284000,13.12%,664,36,08-02-2024,Active
+LN1391,vikram sharma,  Business ,  North ,3125000,14.44%,586,120,06-02-2024,Active
+LN1392,neha verma,PERSONAL,North,170000,14.27,612,120,01-02-2024,Defaulted
+LN1393,  Vikram Verma ,Business,south,4347000,9.93%,483,240,30-03-2024,Closed
+LN1394,ADITYA JOSHI,auto,East,1044000,8.83,579,60,08-02-2024,Active
+LN1395,sanjay singh,Home,East,2276000,14.89,499,60,15-03-2024,Active
+LN1396,Karan Gupta,  Home ,  South ,6619000,11.56,500,60,02-02-2024,Active
+LN1397,  Neha Iyer ,education,NORTH,322000,17.28%,778,180,21-03-2024,Active
+LN1398,  Neha Khan ,Home,  West ,3434000,9.82%,503,12,17-03-2024,NPA
+LN1399,Aarav Sharma,auto,East,1427000,15.84,705,180,25-03-2024,Closed
+LN1400,vikram joshi,  Personal ,NORTH,170000,11.37,712,24,18-01-2024,Active
