@@ -12,17 +12,17 @@ An end-to-end loan risk analytics project: raw quarterly loan files are cleaned 
 ### 1. Executive Summary
 High-level view of the portfolio: total loans, bad loan rate, average credit score, portfolio value and recovery rate, with loan type, region and quarterly breakdowns.
 
-![Executive Summary](Images/page1_executive_summary.png)
+![Executive Summary](Finance%20Risk%20Analytics%20-%20Executive%20Summary.png)
 
 ### 2. Risk Analysis
 Where the risk sits: NPA and defaulted amounts, loans by risk category and status, bad loans by loan type, and bad loan rate by region.
 
-![Risk Analysis](Images/page2_risk_analysis.png)
+![Risk Analysis](Finance%20Risk%20Analytics%20-%20Risk%20Analysis.png)
 
 ### 3. Loan Details
 Loan-level table with customer, loan type, region, amount, interest rate, credit score, risk category and status, plus a Top 5 high-risk loans list.
 
-![Loan Details](Images/page3_loan_details.png)
+![Loan Details](Finance%20Risk%20Analytics%20-%20Loan%20Details.png)
 
 ---
 
